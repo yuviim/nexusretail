@@ -14,6 +14,10 @@ I also used this project as my hands-on companion while studying for the AWS Sol
 
 **Region:** eu-central-1 (Frankfurt)
 
+## How this was built
+
+I built this with Claude Code as a pair programmer. The AWS architecture, the Terraform, the security choices and the trade-offs described here are my own, and I can walk through any part of the code.
+
 ---
 
 ## Quick start
